@@ -1,7 +1,5 @@
 ![David Betteridge](https://github.com/DavidBetteridge/DavidBetteridge/blob/main/me%20(2).png)
 
-### Welcome to my GitHub account 👋
-
 My website including my running map can be found at https://davidbetteridge.net
 
 <!--
