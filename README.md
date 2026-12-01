@@ -2,7 +2,7 @@
 
 ### Welcome to my GitHub account 👋
 
-My website including my running map could be found at https://davidbetteridge.net
+My website including my running map can be found at https://davidbetteridge.net
 
 <!--
 **DavidBetteridge/DavidBetteridge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
